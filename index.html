@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>《影響力》羅伯特·查爾迪尼 6 大說服原則總整理 | 完整實用指南</title>
+  <meta name="description" content="羅伯特·查爾迪尼（Robert B. Cialdini）經典心理學巨作《影響力》6 大說服力原則（互惠、承諾一致、社會認同、喜好、權威、稀缺與認同感）全解析與實用案例手冊。">
+  
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg-primary: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #64748b;
+      --border-color: #e2e8f0;
+      --primary-color: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-light: #eff6ff;
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+      --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      
+      --base-font-size: 19px;
+      --content-max-width: 900px;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #0f172a;
+      --bg-surface: #1e293b;
+      --bg-subtle: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --text-light: #94a3b8;
+      --border-color: #334155;
+      --primary-color: #3b82f6;
+      --primary-hover: #60a5fa;
+      --primary-light: #1e3a8a;
+    }
+
+    /* Accessibility / Large Font mode overrides */
+    html {
+      font-size: var(--base-font-size);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.75;
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Top Reading Progress Bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #2563eb, #7c3aed, #ec4899);
+      width: 0%;
+      z-index: 1000;
+      transition: width 0.1s ease-out;
+    }
+
+    /* Header Nav */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      z-index: 900;
+      padding: 0.75rem 1.5rem;
+    }
+
+    [data-theme="dark"] header {
+      background: rgba(30, 41, 59, 0.85);
+    }
+
+    .header-container {
+      max-width: var(--content-max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary-color);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn-icon {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      padding: 0.4rem 0.8rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-icon:hover {
+      background: var(--primary-color);
+      color: #ffffff;
+      border-color: var(--primary-color);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: var(--content-max-width);
+      margin: 2.5rem auto 4rem auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 1.25rem;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 2.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background: linear-gradient(180deg, #2563eb, #7c3aed);
+    }
+
+    .badge-tag {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary-color);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    h1.hero-title {
+      font-size: 2.2rem;
+      font-weight: 900;
+      line-height: 1.3;
+      margin: 0 0 1rem 0;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-author {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-summary {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-main);
+      background: var(--bg-subtle);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0.75rem;
+      border-left: 4px solid var(--primary-color);
+    }
+
+    /* Navigation Pills / TOC */
+    .toc-section {
+      margin-bottom: 2.5rem;
+    }
+
+    .toc-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-muted);
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .toc-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 0.75rem;
+      padding: 0.9rem 1.1rem;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-card:hover {
+      border-color: var(--primary-color);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      color: var(--primary-color);
+    }
+
+    .toc-card .num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      color: var(--primary-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    /* Principle Card */
+    .principle-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 1.25rem;
+      padding: 2.25rem;
+      margin-bottom: 2.5rem;
+      box-shadow: var(--shadow-md);
+      transition: all 0.3s ease;
+      scroll-margin-top: 5rem;
+    }
+
+    .principle-card:hover {
+      box-shadow: var(--shadow-lg);
+    }
+
+    .principle-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .principle-num {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: #ffffff;
+      width: 48px;
+      height: 48px;
+      border-radius: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Distinct Principle Badge Colors */
+    .p1 .principle-num { background: linear-gradient(135deg, #ef4444, #dc2626); }
+    .p2 .principle-num { background: linear-gradient(135deg, #f59e0b, #d97706); }
+    .p3 .principle-num { background: linear-gradient(135deg, #10b981, #059669); }
+    .p4 .principle-num { background: linear-gradient(135deg, #ec4899, #db2777); }
+    .p5 .principle-num { background: linear-gradient(135deg, #6366f1, #4f46e5); }
+    .p6 .principle-num { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+    .p7 .principle-num { background: linear-gradient(135deg, #14b8a6, #0d9488); }
+
+    .principle-title-group h2 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    .principle-title-group .en-title {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    .section-box {
+      margin-bottom: 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .concept-box {
+      background: var(--bg-subtle);
+      padding: 1.1rem 1.3rem;
+      border-radius: 0.75rem;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    .mechanism-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .tag-item {
+      background: var(--primary-light);
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 0.5rem;
+    }
+
+    .app-list {
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .app-list li {
+      position: relative;
+      padding-left: 1.8rem;
+      margin-bottom: 0.8rem;
+      line-height: 1.7;
+    }
+
+    .app-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #10b981;
+      font-weight: 900;
+      font-size: 1.1rem;
+    }
+
+    .defense-box {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      color: #9f1239;
+      padding: 1.1rem 1.3rem;
+      border-radius: 0.75rem;
+      font-size: 1.02rem;
+      margin-top: 1.5rem;
+    }
+
+    [data-theme="dark"] .defense-box {
+      background: #881337;
+      border-color: #9f1239;
+      color: #ffe4e6;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: var(--primary-color);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Mobile Formatting */
+    @media (max-width: 640px) {
+      :root {
+        --base-font-size: 17px;
+      }
+
+      .container {
+        padding: 0 1rem;
+      }
+
+      h1.hero-title {
+        font-size: 1.65rem;
+      }
+
+      .hero {
+        padding: 1.5rem;
+      }
+
+      .principle-card {
+        padding: 1.5rem;
+      }
+
+      .principle-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+
+      .toc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Progress Bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Sticky Header Controls -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="brand">
+        <i class="fa-solid fa-book-open-reader"></i> 影響力 6 大原則
+      </a>
+      <div class="controls">
+        <button class="btn-icon" id="btn-font-dec" title="字體縮小">A-</button>
+        <button class="btn-icon" id="btn-font-inc" title="字體放大">A+</button>
+        <button class="btn-icon" id="btn-theme" title="切換深色/淺色模式">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <div class="container">
+    
+    <!-- Hero Banner -->
+    <div class="hero">
+      <span class="badge-tag"><i class="fa-solid fa-brain"></i> 經典心理學與說服力巨作</span>
+      <h1 class="hero-title">《影響力》6 大說服力原則全解析</h1>
+      <div class="hero-author">
+        <i class="fa-solid fa-user-pen"></i> 原著作者：羅伯特·查爾迪尼 (Robert B. Cialdini, Ph.D.)
+      </div>
+      <div class="hero-summary">
+        💡 <strong>導讀概要</strong>：亞利桑那州立大學知名心理學教授羅伯特·查爾迪尼在經典著作《影響力》（*Influence: The Psychology of Persuasion*）中指出，人們在面對複雜決策時，習慣使用 <strong>「心理捷徑」（Mental Shortcuts）</strong>。掌握這 6 大心理原則，能幫助你在商業溝通、行銷、談判與日常生活中發揮巨大影響力，同時避免受詐術操弄。
+      </div>
+    </div>
+
+    <!-- Table of Contents / Quick Jump -->
+    <div class="toc-section">
+      <div class="toc-title">
+        <i class="fa-solid fa-list-check"></i> 快速導覽（點擊直接跳轉）：
+      </div>
+      <div class="toc-grid">
+        <a href="#p1" class="toc-card">
+          <span>1. 互惠原則</span>
+          <span class="num">1</span>
+        </a>
+        <a href="#p2" class="toc-card">
+          <span>2. 承諾與一致性</span>
+          <span class="num">2</span>
+        </a>
+        <a href="#p3" class="toc-card">
+          <span>3. 社會認同</span>
+          <span class="num">3</span>
+        </a>
+        <a href="#p4" class="toc-card">
+          <span>4. 喜好原則</span>
+          <span class="num">4</span>
+        </a>
+        <a href="#p5" class="toc-card">
+          <span>5. 權威原則</span>
+          <span class="num">5</span>
+        </a>
+        <a href="#p6" class="toc-card">
+          <span>6. 稀缺原則</span>
+          <span class="num">6</span>
+        </a>
+        <a href="#p7" class="toc-card">
+          <span>7. 認同感 (補充)</span>
+          <span class="num">7</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Principle 1 -->
+    <div id="p1" class="principle-card p1">
+      <div class="principle-header">
+        <div class="principle-num">1</div>
+        <div class="principle-title-group">
+          <h2>互惠原則</h2>
+          <div class="en-title">Reciprocity Principle</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #ef4444;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          人類社會文明建立在「互惠互利」的契約之上。當有人先主動給予我們某種好處、禮物或幫助時，我們的內心會產生強烈的<strong>心理負債感</strong>，急切地想要予以回報。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">主動給予價值</span>
+          <span class="tag-item">心理負債感</span>
+          <span class="tag-item">門面效應 (Door-in-the-Face)</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>免費試試/試用</strong>：超市提供免費試吃、SaaS 軟體提供 14 天全功能免費試用，顧客獲得好處後，購買意願大幅提升。</li>
+          <li><strong>先給予價值（價值先行）</strong>：顧問或業務在簽約前，主動提供免費產業分析報告或專屬建議書，拉近信任距離。</li>
+          <li><strong>談判技巧（門面效應）</strong>：先提出一個對方極可能拒絕的大要求，對方拒絕後，你「退讓」提出較小的真實要求，對方會將你的退讓視為一種恩惠而答應。</li>
+        </ul>
+      </div>
+
+      <div class="defense-box">
+        🛡️ <strong>防禦與防詐提示</strong>：分清對方給予的好處是「出於真誠的善意」還是「刻意安排的套路」。若屬於後者，請在內心將該禮物定義為「促銷手段」，即可瞬間解開心理負債感。
+      </div>
+    </div>
+
+    <!-- Principle 2 -->
+    <div id="p2" class="principle-card p2">
+      <div class="principle-header">
+        <div class="principle-num">2</div>
+        <div class="principle-title-group">
+          <h2>承諾與一致性原則</h2>
+          <div class="en-title">Commitment and Consistency Principle</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          人們極度渴望讓自己的言行、態度與信念保持高度一致。一旦我們公開做出承諾或採取某種立場，就會產生內部與外部壓力去維持這項承諾，以免被標籤為言而無信。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">得寸進尺法 (Foot-in-the-Door)</span>
+          <span class="tag-item">公開承諾</span>
+          <span class="tag-item">微小起步</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>得寸進尺法 (Foot-in-the-Door)</strong>：先讓顧客完成極小的動作（如填問卷、簽名支持公益），隨後再提出相關的購買要求，成功率提高數倍。</li>
+          <li><strong>公開發表目標</strong>：減重、考證照或執行新計畫時，將目標公開於社群媒體，利用一致性壓力推動自己堅持到底。</li>
+          <li><strong>預交定金與書面協議</strong>：付微量定金或親手寫下承諾，會大幅減少預約棄單率。</li>
+        </ul>
+      </div>
+
+      <div class="defense-box">
+        🛡️ <strong>防禦與防詐提示</strong>：注意「胃部信號」（當意識到自己只是為了表面面子而勉強答應）與「心靈深處信號」（問自己：「如果時光倒流重新選擇，現在的我還會做這個決定嗎？」）。
+      </div>
+    </div>
+
+    <!-- Principle 3 -->
+    <div id="p3" class="principle-card p3">
+      <div class="principle-header">
+        <div class="principle-num">3</div>
+        <div class="principle-title-group">
+          <h2>社會認同原則</h2>
+          <div class="en-title">Social Proof Principle</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #10b981;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          在處於不確定性或資訊不足的環境下，人們會傾向觀察並模仿「大眾或同儕」的行為來作為自己行動的依據。這是一種人類祖先為了避險而演化出的從眾心理。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">從眾心理</span>
+          <span class="tag-item">同儕影響</span>
+          <span class="tag-item">熱銷案例與好評</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>顧客真實評價與銷量</strong>：電商頁面標註「已售出 10,000+ 件」、「滿分 4.9 星好評」，能瞬間化解新顧客的疑慮。</li>
+          <li><strong>排隊與人潮效應</strong>：熱門餐廳讓等候顧客在門口排隊，路人看到人潮會自動認定「這家店一定很美味」。</li>
+          <li><strong>同儕相似性訴求</strong>：飯店房間標語：「75% 入住本房間的房客選擇重複使用毛巾」，比傳統環保宣導更有效。</li>
+        </ul>
+      </div>
+
+      <div class="defense-box">
+        🛡️ <strong>防禦與防詐提示</strong>：警惕人為偽造的社會認同（如網軍洗板、虛假好評、臨演排隊）。盲目從眾往往會掉入陷阱。
+      </div>
+    </div>
+
+    <!-- Principle 4 -->
+    <div id="p4" class="principle-card p4">
+      <div class="principle-header">
+        <div class="principle-num">4</div>
+        <div class="principle-title-group">
+          <h2>喜好原則</h2>
+          <div class="en-title">Liking Principle</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #ec4899;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          人們更容易被自己「認識且喜歡」的人說服。影響喜好的主要心理因素包括：<strong>外貌吸引力、相似性（共通點）、稱讚與肯定、共同合作目標</strong>。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">尋找相似點</span>
+          <span class="tag-item">真誠讚美</span>
+          <span class="tag-item">親和力建立</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>建立共同背景與興趣</strong>：頂尖銷售員在交談時會主動發現與顧客的共通點（如來自同鄉、養同款寵物、支持同隊）。</li>
+          <li><strong>社群與直銷派對</strong>：Tupperware 派對模式利用顧客對「朋友」的喜好與信任，讓購買行為自然發生。</li>
+          <li><strong>具體真誠的讚美</strong>：給予對方具體、真誠的稱讚，能迅速建立親密感與好感度。</li>
+        </ul>
+      </div>
+
+      <div class="defense-box">
+        🛡️ <strong>防禦與防詐提示</strong>：將「提出要求的人」與「交易事項本身」進行分離。問自己：「若撇開我對這個人的好感，這項產品/提議本身值得購買嗎？」
+      </div>
+    </div>
+
+    <!-- Principle 5 -->
+    <div id="p5" class="principle-card p5">
+      <div class="principle-header">
+        <div class="principle-num">5</div>
+        <div class="principle-title-group">
+          <h2>權威原則</h2>
+          <div class="en-title">Authority Principle</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #6366f1;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          人類社會普遍對「權威角色」（專家、醫師、學者、行業領袖）帶有天然的順從傾向。這有助於一個群體維持秩序，並能在複雜領域快速做決策。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">專業頭銜</span>
+          <span class="tag-item">制服與服飾</span>
+          <span class="tag-item">權威認證與數據</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>專家與機構背書</strong>：牙膏廣告強調「90% 牙醫師推薦」、保健食品標示「國外權威實驗室雙盲認證」。</li>
+          <li><strong>專業形象與穿著</strong>：商務談判或演講時穿著合身正裝，展現嚴謹權威的形象感知。</li>
+          <li><strong>客觀數據與研究引用</strong>：簡報或行銷文案中引用知名研調機構或頂尖學術期刊的數據。</li>
+        </ul>
+      </div>
+
+      <div class="defense-box">
+        🛡️ <strong>防禦與防詐提示</strong>：思考兩個關鍵問題：「這位專家是真的權威嗎？（檢查真偽）」以及「這位專家在此議題上是否具備客觀性？（考量利益衝突）」。
+      </div>
+    </div>
+
+    <!-- Principle 6 -->
+    <div id="p6" class="principle-card p6">
+      <div class="principle-header">
+        <div class="principle-num">6</div>
+        <div class="principle-title-group">
+          <h2>稀缺原則</h2>
+          <div class="en-title">Scarcity Principle</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #8b5cf6;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          當某種物品、資源或機會變得極為稀少、數量有限或即將失去時，人們對它的感知價值與渴望會急劇飆升。「害怕失去」（FOMO）的動機往往遠大於「獲得」的動機。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">限時限量</span>
+          <span class="tag-item">害怕錯過 (FOMO)</span>
+          <span class="tag-item">獨家限定</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>限時限量活動</strong>：「倒數 2 小時」、「僅限最後 10 席」、「聯名限量款」，大幅加速消費者的購買決定。</li>
+          <li><strong>製造競爭環境</strong>：房仲提示「有另一組買家已出價準備簽約」，激發當前看房者的搶購衝動。</li>
+          <li><strong>獨家內部訊息</strong>：強調資訊的「獨家性」或「內部限定」，接收者會賦予該資訊更高價值。</li>
+        </ul>
+      </div>
+
+      <div class="defense-box">
+        🛡️ <strong>防禦與防詐提示</strong>：當感覺到情緒高漲、極度渴望搶購時，立刻按下暫停鍵。問自己：「我想要它是因為它的實際使用價值，還是只是因為它很稀少？」
+      </div>
+    </div>
+
+    <!-- Principle 7 (Bonus) -->
+    <div id="p7" class="principle-card p7">
+      <div class="principle-header">
+        <div class="principle-num">7</div>
+        <div class="principle-title-group">
+          <h2>認同感原則（補充原則）</h2>
+          <div class="en-title">Unity Principle (from *Pre-Suasion*)</div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-lightbulb" style="color: #14b8a6;"></i> 核心心理機制</div>
+        <div class="concept-box">
+          查爾迪尼於 2016 年出版的續作《預售力》中提出了第 7 個原則：<strong>認同感（Unity）</strong>。人們對於「我們屬於同一群體」（We-ness）的人具有極高的信任感與共鳴。這超越了單純的喜好，昇華為共享的身分認同。
+        </div>
+        <div class="mechanism-tags">
+          <span class="tag-item">身分認同</span>
+          <span class="tag-item">社群歸屬</span>
+          <span class="tag-item">共同創作 (Co-Creation)</span>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-title"><i class="fa-solid fa-briefcase" style="color: #2563eb;"></i> 實務與商業應用</div>
+        <ul class="app-list">
+          <li><strong>社群身分圈層</strong>：Apple 粉絲、Tesla 車主俱樂部、特定體育隊伍球迷，強調「我們是一群這樣的人」。</li>
+          <li><strong>邀請顧客共同創作 (Co-Creation)</strong>：邀請顧客參與產品測試、命名或給予回饋，顧客會對產品產生如親生孩子般的歸屬感。</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="header-container" style="flex-direction: column; gap: 1rem;">
+      <div>
+        📚 整理自 Robert B. Cialdini 經典著作《影響力》 | 頁面設計專為高可讀性優化
+      </div>
+      <div>
+        <a href="https://app.notion.com/p/6-by-Robert-B-Cialdini-2b6c9c671f5780bba7efd055e2a61743?source=copy_link" target="_blank" rel="noopener">
+          <i class="fa-solid fa-link"></i> 檢視原始 Notion 筆記來源
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Theme toggle (Dark / Light)
+    const btnTheme = document.getElementById('btn-theme');
+    const currentTheme = localStorage.getItem('theme') || 'light';
+    if (currentTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      btnTheme.innerHTML = '<i class="fa-solid fa-sun"></i>';
+    }
+
+    btnTheme.addEventListener('click', () => {
+      let theme = document.documentElement.getAttribute('data-theme');
+      if (theme === 'dark') {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'light');
+        btnTheme.innerHTML = '<i class="fa-solid fa-moon"></i>';
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('theme', 'dark');
+        btnTheme.innerHTML = '<i class="fa-solid fa-sun"></i>';
+      }
+    });
+
+    // Font size controls
+    const btnFontInc = document.getElementById('btn-font-inc');
+    const btnFontDec = document.getElementById('btn-font-dec');
+    let currentFontSize = parseInt(localStorage.getItem('fontSize')) || 19;
+
+    function updateFontSize(size) {
+      currentFontSize = Math.min(Math.max(size, 16), 26);
+      document.documentElement.style.setProperty('--base-font-size', currentFontSize + 'px');
+      localStorage.setItem('fontSize', currentFontSize);
+    }
+    updateFontSize(currentFontSize);
+
+    btnFontInc.addEventListener('click', () => updateFontSize(currentFontSize + 2));
+    btnFontDec.addEventListener('click', () => updateFontSize(currentFontSize - 2));
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById('progress-bar').style.width = scrolled + '%';
+    });
+  </script>
+
+</body>
+</html>
